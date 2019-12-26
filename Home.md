@@ -42,6 +42,12 @@ Next, we can use the --help flag to see options available as shown in the follow
 
 ![Express help](https://dpzbhybb2pdcj.cloudfront.net/cantelon/Figures/08fig06_alt.jpg)
 
-Some of these options will generate small portions of the application for us.
+### Generating the application
 
+For this application, we use the -e (or --ejs) flag to use the EJS templating engine. 
+We execute **`express -e shoutbox`**. 
+A fully functional application is created in the **shoutbox** directory. It contains a package.json file to describe the project and its dependencies, the application file itself, the **public** file directories and a directory for route handlers.
 
+### Exploring the application
+
+If we open the package.json in an editor we can see the application dependencies as shown below
