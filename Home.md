@@ -41,3 +41,7 @@ First, install express-generator globally with npm
 Next, we can use the --help flag to see options available as shown in the following figure
 
 ![Express help](https://dpzbhybb2pdcj.cloudfront.net/cantelon/Figures/08fig06_alt.jpg)
+
+Some of these options will generate small portions of the application for us.
+
+
