@@ -10,3 +10,17 @@ In addition to environment-specific functionality configuration, we may want som
 >> **` set NODE_ENV=production`**
 >> **` node app`** <br>
 >These environment variables will be accessible in our application via the **`process.env`** object.
+
+Express has a minimal environment-driven configuration system, consisting of several methods, all driven by the NODE_ENV environment variable:
+
+* app.set()
+* app.get()
+* app.enable()
+* app.disable()
+* app.enabled()
+* app.disabled()
+
+We'll learn how to use the configuration system to customize the way Express behaves and how to use this system for our own purposes throughout development?
+
+Let's take a closer look at what _environment-based configuration_ means. Although the NODE_ENV environment variable originated in Express many other Node frameworks have adopted it as a means to notify the Node application which environment it's operating within, defaulting to **development**
+
