@@ -8,5 +8,5 @@ In addition to environment-specific functionality configuration, we may want som
 >> **`$ NODE_ENV=production node app`**
 >In Windows we can use the following command:
 >> **` set NODE_ENV=production`**
->> **` node app`**
+>> **` node app`** <br>
 >These environment variables will be accessible in our application via the **`process.env`** object.
