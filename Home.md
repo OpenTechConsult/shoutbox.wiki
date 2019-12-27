@@ -75,6 +75,9 @@ Here are the requirements for the Shoutbox application
 
 By examining the requirements, it is becoming apparent that we need to store data and handle authentication. We also need to validate user input. The necessary routes look something like this.
 
-API ROUTES
-========== 
+API Routes
+----------
+* GET /api/entries: Get a list of entries
+* GET /api/entries/page: Get a single page of entries
+* POST/api/entry: Create a new shoutbox entry
 
