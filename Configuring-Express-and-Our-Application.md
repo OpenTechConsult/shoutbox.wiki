@@ -5,11 +5,8 @@ In addition to environment-specific functionality configuration, we may want som
 ## Setting environment variables
 
 >To set environment variable in UNIX systems we can use this command:
-
 >> **`$ NODE_ENV=production node app`**
-
 >In Windows we can use the following command:
-
 >> **` set NODE_ENV=production`**
 >> **` node app`**
 
