@@ -91,3 +91,13 @@ Web UI Routes
 * GET /login: Show the sign-in form
 * POST /login: Sign-in
 * GET /logout
+
+The layout is similar to that of most web application. It will be a good thing to use this layout structure as a template for our application in the future.
+
+In the app.js listing, we have noticed some calls to app.set:
+
+```js
+app.set('views', path.join(__dirname, 'views'));
+app.set('view engine', 'ejs');
+```
+This is how Express applications are configured.
