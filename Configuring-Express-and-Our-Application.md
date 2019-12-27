@@ -24,3 +24,24 @@ We'll learn how to use the configuration system to customize the way Express beh
 
 Let's take a closer look at what _environment-based configuration_ means. Although the NODE_ENV environment variable originated in Express many other Node frameworks have adopted it as a means to notify the Node application which environment it's operating within, defaulting to **development**
 
+
+The **`app.configure`** methods accepts optional string representing the environment, and a function. When environment matches the string passed, the callback is immediately invoked; when only a function is given, it's invoked for all environments. These environment names are arbitrary. For example we may have _development_, _stage_, _test_, and _production_
+
+```js
+if(app.get('env') === 'development') {
+    app.use(express.errorHandler());
+}
+````
+
+Express uses this configuration system internally, allowing us to customize how Express behaves. But it's also available for our own use.
+
+Express provide boolean variants for **`app.set()`** and **`app.get()`**
+
+For example  app.enable(setting)   <===>  app.set(setting, true)
+             app.enabled(setting)  ==> to check whether the value was enabled.
+
+A useful setting for developing API with Express is the **json spaces** option. If added to our app.js file, our JSON will be printed in a more readable format.
+
+> `app.set('json spaces' 2);`
+
+Next step is to look at how to render views in express.
