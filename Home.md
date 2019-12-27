@@ -81,3 +81,13 @@ API Routes
 * GET /api/entries/page: Get a single page of entries
 * POST/api/entry: Create a new shoutbox entry
 
+
+Web UI Routes
+-------------
+GET /post: The form for a new entry
+POST /post: Post a new entry
+GET /register: Show the registration form
+POST /register: Create a new account
+GET /login: Show the sign-in form
+POST /login: Sign-in
+GET /logout
