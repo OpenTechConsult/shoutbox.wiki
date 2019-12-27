@@ -50,5 +50,9 @@ A fully functional application is created in the **shoutbox** directory. It cont
 
 ### Exploring the application
 
-If we open the package.json in an editor we can see the application dependencies as shown below ![Generated package.json contents](https://github.com/OpenTechConsult/shoutbox/blob/master/public/images/package_json_content.png)
+If we open the package.json in an editor we can see the application dependencies as shown below 
+
+![Generated package.json contents](https://github.com/OpenTechConsult/shoutbox/blob/master/public/images/package_json_content.png)
+
+
 
