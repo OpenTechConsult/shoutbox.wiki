@@ -20,5 +20,31 @@ Express provides two ways to render views:
 * At the **application level** with `app.render()`
 * At the **response level** with `res.render()` which uses `app.render()` internally.
 
-In this project, we'll only use `res.render()`. If we look at `./routes/index.js` a function is defined that invokes `res.render('index')` in order to render the `./views/index.ejs`.
+In this project, we'll only use `res.render()`. If we look at `./routes/index.js` a function is defined that invokes `res.render('index')` in order to render the `./views/index.ejs` as shown in the following code.
+
+```js
+router.get('/', function(req, res, next) {
+  res.render('index', { title: 'Express' });
+});
+```
+
+Before we look at `res.render()` closely, let's see how to configure the view system.
+
+## Configuring the view System
+
+Configuring Express view system is very simple. Even though the **`express`** command generated the configuration for us, it's still useful to know what is behind the scenes, so we can make change when needed to.
+Configuring the view system generally  consist of three things :
+
+* Adjusting the view lookup
+* Configuring the template engine
+* Enable view caching to reduce file I/O
+
+### Changing the lookup directory
+
+Here is the snippet of the **views** setting created by Express.
+
+>  `app.set('views', __dirname + '/views');`
+
+This snippet specifies the directory that express will use during view lookup. 
+It's a good idea to use **`__dirname`** so that the application is not dependent on the current working directory.
 
