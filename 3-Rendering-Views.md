@@ -66,4 +66,22 @@ app.get('/feed', function(){
 });
 ````
 
+### View caching
 
+The **view cache** is enabled by default in the production environment. **View cache** prevents subsequent `render()` calls to perform disk I/O. The content of the templates are saved in memory, greatly improving performance.
+
+This setting is disabled in development environment, in order to edit template files without restarting the server.
+
+As illustrated in the following figure, when **view cache** is disabled, the template is read from disk on every request. When **view cache** is enabled, the disk is hit only once per template.
+
+![The view cache setting](https://dpzbhybb2pdcj.cloudfront.net/cantelon2/Figures/06fig09_alt.jpg)
+
+Next we are going to see how Express locates views in order to render them.
+
+### View lookup
+
+The way the lookup process works is similar to the way Node's `require()` works. When `res.render()` or `app.render()` is invoked, Express first checks whether a file exists at an absolute path. Next, Express looks relatives to the **views** directory. Finally, Express tries an index file. 
+
+The process is represented in the following flowchart:
+
+![Express view lookup process](https://dpzbhybb2pdcj.cloudfront.net/cantelon2/Figures/06fig10.jpg)
