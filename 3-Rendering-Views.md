@@ -85,3 +85,15 @@ The way the lookup process works is similar to the way Node's `require()` works.
 The process is represented in the following flowchart:
 
 ![Express view lookup process](https://dpzbhybb2pdcj.cloudfront.net/cantelon2/Figures/06fig10.jpg)
+
+Because **ejs** is set as the default engine, the `render` call omits the .ejs extension, and the template file will still be resolved correctly.
+
+Generally, as the application evolves, we will need more views, sometimes several views for a single resource. Using **view lookup** can help with organization. For example: Create subdirectories related to resource and create views within them.
+
+Subdirectories eliminates redundant parts of names (edit-entry.ejs and show-entry.ejs). Express then add the **view engine** extension and resolve `res.render('entries/edit')` to  `./views/entries/edit.ejs`.
+
+Express checks for a file **`named`** index that reside in subdirectories of the view directory.
+
+When files are named with a pluralized resource, such as entries, this 
+
+
